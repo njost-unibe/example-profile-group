@@ -1,0 +1,14 @@
+{
+  "id": "exp00",
+  "title": [
+    {
+      "lang": "de",
+      "value": "Beispiel eines Metadatenprofils für Testaufgaben"
+    }
+  ],
+  "creator": "ICER - Universität Bern",
+  "profiles": [
+    "unit.json",
+    "item.json"
+  ]
+}
