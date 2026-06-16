@@ -23,7 +23,7 @@
           ],
           "type": "vocabulary",
           "parameters": {
-            "url": "https://njost-unibe.github.io/text-vocabulary/njost-unibe.github.io/text-vocabulary/difficulty/index.html",
+            "url": "https://njost-unibe.github.io/text-vocabulary/njost-unibe.github.io/text-vocabulary/difficulty/index.json",
             "allowMultipleValues": false,
             "hideNumbering": true
           }

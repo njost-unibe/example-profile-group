@@ -84,7 +84,7 @@
           ],
           "type": "vocabulary",
           "parameters": {
-            "url": "https://njost-unibe.github.io/text-vocabulary/njost-unibe.github.io/text-vocabulary/age_grp/index.html",
+            "url": "https://njost-unibe.github.io/text-vocabulary/njost-unibe.github.io/text-vocabulary/age_grp/index.json",
             "allowMultipleValues": false,
             "hideNumbering": true,
             "maxLevel": 1
