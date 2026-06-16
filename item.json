@@ -1,0 +1,49 @@
+{
+  "id": "https://raw.githubusercontent.com/njost-unibe/example-profile-group/main/item.json",
+  "label": [{
+    "lang": "de",
+    "value": "ICER Testprofil - Item"
+  }],
+  "groups": [
+    {
+      "label": [
+        {
+          "lang": "de",
+          "value": "Item"
+        }
+      ],
+      "entries": [
+        {
+          "id": "icer_item_difficulty",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Schwierigkeitsstufe"
+            }
+          ],
+          "type": "vocabulary",
+          "parameters": {
+            "url": "https://njost-unibe.github.io/text-vocabulary/njost-unibe.github.io/text-vocabulary/difficulty/index.html",
+            "allowMultipleValues": false,
+            "hideNumbering": true
+          }
+        },
+        {
+          "id": "icer_time_item",
+          "label": [
+            {
+              "lang": "de",
+              "value": "Itemzeit"
+            }
+          ],
+          "type": "number",
+          "parameters": {
+            "minValue": 0,
+            "digits": 0,
+            "isPeriodSeconds": true
+          }
+        }
+      ]
+    }
+  ]
+}
